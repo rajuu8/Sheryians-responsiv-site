@@ -1,0 +1,237 @@
+@font-face {
+  font-family: bby;
+  src: url(HelveticaNowDisplay-Regular_5Mzhp8KlA8_CAVTbnsPOM.woff2);
+}
+@font-face {
+  font-family: bhutkii;
+  src: url(NeueMachina-Regular_DQCmjH1st.ttf);
+}
+@font-face {
+  font-family: stick;
+  src: url(Stick-Regular.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #000000;
+  color: white;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12rem;
+}
+main nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+main nav .nav-left {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 10rem;
+}
+main nav .nav-left img {
+  width: 2rem;
+}
+main nav .nav-left h1 {
+  font-size: 1rem;
+}
+main .nav-two {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+main .nav-two a {
+  color: white;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+main .nav-two i {
+  font-size: 1.5rem;
+}
+main .nav-three {
+  display: none;
+  gap: 1.88rem;
+}
+main .nav-three a {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 100;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-decoration: none;
+}
+main .nav-three #kodr {
+  animation: moveRight 0.4s ease-in-out infinite alternate;
+}
+main .nav-three #kodr-two {
+  animation: moveRight 0.4s ease-in-out infinite alternate;
+}
+main .nav-three button {
+  padding: 0.6rem 2.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: aqua;
+  font-size: 1.2rem;
+  box-shadow: 0px 0px 10px aqua;
+}
+main section {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+  padding: 1rem;
+  text-transform: capitalize;
+}
+main section h1 {
+  text-align: center;
+  font-size: 2.9rem;
+  font-weight: 400;
+  font-family: bhutkii;
+  line-height: 3.5rem;
+}
+main section h1 span {
+  color: aqua;
+}
+main section h1 #font {
+  font-family: stick;
+}
+main section #p {
+  display: none;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 2rem;
+  width: 90%;
+  max-width: 600px;
+  text-transform: capitalize;
+}
+main section #p span {
+  color: aqua;
+}
+main section button {
+  padding: 0.5em 1.7rem;
+  font-family: stick;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: aqua;
+  font-size: 1.2rem;
+  box-shadow: 0px 0px 10px aqua;
+}
+main section .num {
+  display: flex;
+  gap: 2rem;
+  margin-top: 3.5rem;
+}
+main section .num .one, main section .num .two, main section .num .three {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main section .num .one h2, main section .num .two h2, main section .num .three h2 {
+  font-size: 0.9rem;
+  font-family: stick;
+  font-weight: 200;
+}
+main section .num .one p, main section .num .two p, main section .num .three p {
+  font-size: 1rem;
+}
+
+@keyframes moveRight {
+  0% {
+    transform: translateX(-0.3rem);
+  }
+  100% {
+    transform: translateX(0.3rem);
+  }
+}
+@media (min-width: 800px) {
+  nav {
+    padding: 2rem !important;
+  }
+  nav .nav-left img {
+    width: 3rem !important;
+  }
+  nav .nav-two {
+    display: none;
+  }
+  nav .nav-three {
+    display: flex;
+  }
+  section {
+    gap: 4rem !important;
+  }
+  section h1 {
+    width: 70%;
+    font-size: 3rem !important;
+    position: relative !important;
+  }
+  section #p {
+    display: block !important;
+    right: 4rem;
+    position: absolute !important;
+    width: 25vw !important;
+    text-align: center !important;
+    font-size: 0.8rem !important;
+    opacity: 0.5;
+    line-height: 1rem !important;
+    margin-top: -12rem !important;
+  }
+  section .num {
+    margin-top: 8rem !important;
+    gap: 5rem !important;
+  }
+  section .num .one h2, section .num .two h2, section .num .three h2 {
+    font-size: 3rem !important;
+  }
+}
+@media (min-width: 1200px) {
+  main {
+    gap: 3rem !important;
+  }
+  main nav {
+    display: flex !important;
+    gap: 5rem !important;
+  }
+  main nav .nav-left img {
+    width: 2rem !important;
+  }
+  main nav .nav-three {
+    display: flex !important;
+    gap: 4rem !important;
+  }
+  main nav .nav-three a h4 {
+    margin-top: 0.5rem;
+    font-size: 1rem !important;
+    font-weight: 600 !important;
+  }
+  main section h1 {
+    margin-top: -3.3rem;
+    width: 41rem !important;
+    font-size: 4rem !important;
+    line-height: 5rem !important;
+  }
+  main section .num {
+    margin-top: 0 !important;
+  }
+  main section #p {
+    margin-top: 0.1rem !important;
+    width: 14rem !important;
+    font-size: 0.8rem !important;
+    line-height: 1.5rem !important;
+    margin-right: 4rem !important;
+  }
+}/*# sourceMappingURL=style.css.map */

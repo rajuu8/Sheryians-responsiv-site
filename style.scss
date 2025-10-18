@@ -1,0 +1,312 @@
+@font-face {
+    font-family: bby;
+    src: url(HelveticaNowDisplay-Regular_5Mzhp8KlA8_CAVTbnsPOM.woff2);
+}
+
+@font-face {
+    font-family: bhutkii;
+    src: url(NeueMachina-Regular_DQCmjH1st.ttf);
+}
+
+@font-face {
+    font-family: stick;
+    src: url(Stick-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html , body {
+    height: 100%;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000;
+    color: white;
+}   
+
+@mixin display{
+    display: flex;
+    align-items: center;
+}
+
+@mixin btn  {
+        border: none;
+        border-radius: 0.5rem;
+        background-color: aqua;
+        font-size: 1.2rem;
+        box-shadow: 0px 0px 10px aqua;
+    }
+
+    @mixin center ()
+    {
+       display: flex;
+       align-items: center;
+       flex-direction: column;
+       gap: 2rem;
+    }
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12rem;
+    
+    nav {
+        width: 100%;
+        @include display();
+        justify-content: space-between;
+        padding: 10px 20px;
+
+        .nav-left {
+            @include display();
+            gap: 0.9rem;
+            width: 10rem;
+
+            img {
+            width: 2rem;
+        }
+        h1 {
+            font-size: 1rem;
+        }
+        }
+        
+    }
+
+    .nav-two {
+        @include display();
+        gap: 1.25rem;
+
+        a {
+            color: white;
+            font-size: 1.2rem;
+            text-decoration: none;
+        }
+        i {
+            font-size: 1.5rem;
+        }
+    }
+
+    
+    .nav-three {
+        display: none;
+        gap: 1.88rem;
+
+        a {
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 100;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-decoration: none;
+            
+        }
+
+        #kodr {
+            animation: moveRight 0.4s ease-in-out infinite alternate;
+        }
+
+        #kodr-two {
+            animation: moveRight 0.4s ease-in-out infinite alternate;
+        }
+
+        button {
+            padding: 0.6rem 2.5rem;
+            @include btn();
+        }
+    }
+
+
+
+    section  {
+        width: 100%;
+        @include center();
+        justify-content: center;
+        padding:  1rem;
+        text-transform: capitalize;
+
+        h1 {
+            text-align: center;
+            font-size: 2.9rem;
+            font-weight: 400;
+            font-family: bhutkii;
+            line-height: 3.5rem;
+
+            span {
+                color: aqua;
+            }
+
+            #font {
+                font-family: stick;
+            }
+        }
+
+        #p {
+            display: none;
+            text-align: center;
+            font-size: 1.2rem;
+            line-height: 2rem;
+            width: 90%;
+            max-width: 600px;
+            text-transform: capitalize;
+
+            span {
+                color: aqua;
+            }
+        }
+        button {
+            padding: 0.5em 1.7rem;
+            font-family: stick;
+            @include btn();
+        }
+
+       .num {
+            display: flex;
+            gap: 2rem;
+            margin-top: 3.5rem;
+
+            .one, .two, .three {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                h2 {
+                    font-size: 0.9rem;
+                    font-family: stick;
+                    font-weight: 200;
+                }
+                p{
+                    font-size: 1rem;
+                }
+                
+            }
+
+
+
+            
+        }
+
+    }
+
+    
+}
+
+
+// anamations
+
+@keyframes moveRight {
+  0% {
+    transform: translateX(-0.3rem);   // start position
+  }
+  100% {
+    transform: translateX(0.3rem); // end position
+  }
+}
+
+
+
+
+@media (min-width:800px ){
+    nav {
+
+        
+        padding: 2rem !important;
+        .nav-left {
+
+            img {
+                width: 3rem !important;
+            }
+        }
+        .nav-two {
+            display: none;
+        }
+
+        .nav-three {
+            display: flex ;
+        }
+    }
+
+    section {
+        gap: 4rem !important;
+        h1 {
+            width: 70%;
+            font-size: 3rem !important;
+            position: relative !important;
+        }
+
+        #p {
+            display: block !important;
+            right: 4rem;
+            position: absolute !important;
+            width: 25vw !important;
+            // border: 2px solid aqua;
+            text-align: center !important;
+            font-size: 0.8rem !important;
+            opacity: 0.5;
+            line-height: 1rem !important;
+            margin-top: -12rem !important;
+        }
+
+       .num {
+        margin-top : 8rem !important;
+        gap: 5rem !important;
+
+        .one h2, .two h2 , .three h2 {
+            font-size: 3rem !important;
+        }
+       }
+    }
+}
+
+@media (min-width:1200px ){
+    main {
+        gap: 3rem !important;
+        nav {
+            display: flex !important;
+            gap: 5rem !important;
+
+            .nav-left {
+                img {
+                    width: 2rem !important;
+                }
+            }
+
+            .nav-three {
+                display: flex !important;
+                gap: 4rem !important;
+                
+                a {
+                    h4 { 
+                        margin-top: 0.5rem;
+                        font-size: 1rem !important;
+                        font-weight: 600 !important;
+                    }
+                }
+                 
+            }
+        }
+
+
+        section {
+            h1 {
+                margin-top: -3.3rem;
+                width: 41rem !important;
+                font-size: 4rem !important;
+                line-height: 5rem !important;
+            }
+            .num {
+                margin-top: 0 !important; // button aur num ke beech ka gap hat gaya
+            }
+
+            #p {
+                margin-top: 0.1rem !important;
+                width: 14rem !important;
+                font-size: 0.8rem !important;
+                line-height: 1.5rem !important;
+                margin-right : 4rem !important;
+            }
+        }
+    }
+}
+
